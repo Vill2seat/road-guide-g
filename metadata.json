@@ -1,0 +1,6 @@
+{
+  "name": "Road Guide",
+  "description": "Eco-conscious route navigator and environmental tracker analyzing air quality, road proximity, and green buffers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
